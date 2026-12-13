@@ -1,90 +1,111 @@
+<div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:2563EB&height=200&section=header&text=Sayan%20Kumar%20Patra&fontSize=42&fontColor=FFFFFF&animation=fadeIn)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Discipline%20today%2C%20Success%20tomorrow.&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST%20%7C%20LIFELONG%20LEARNER&descSize=14&descAlignY=60" alt="Banner" width="100%"/>
 
-# 👋 Hi, I'm Sayan Kumar Patra
+# Sayan Kumar Patra
 
-### Full-Stack & AI Developer
+![Full-Stack & AI Developer](https://img.shields.io/badge/Full--Stack%20%26%20AI%20Developer-5b3df5?style=for-the-badge)
 
-Building modern web applications and exploring AI-powered digital experiences.
+*Building modern web applications and exploring AI-powered digital experiences.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sayankumarpatra.web.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sayan-kumar-patra-509b87347)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/SayanKumarPatra)
+📍 West Bengal, India &nbsp;•&nbsp; 🌐 [sayankumarpatra.web.app](https://sayankumarpatra.web.app) &nbsp;•&nbsp; ✉️ [sayankumarpatra@gmail.com](mailto:sayankumarpatra@gmail.com)
+
+[![Follow](https://img.shields.io/github/followers/SayanKumarPatra?label=Follow&style=social)](https://github.com/SayanKumarPatra)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
 I'm **Sayan Kumar Patra**, a Full-Stack & AI Developer passionate about building modern, scalable, and user-friendly digital experiences.
 
 - 🚀 Building modern web applications and digital products.
 - 💻 Working with React, Next.js, JavaScript and TypeScript.
-- 🔥 Working with Firebase and Supabase.
+- 🔥 Developing backend solutions using Firebase and Supabase.
 - 🤖 Exploring AI-powered applications.
 - 🎨 Interested in modern UI/UX and responsive design.
 - 🌱 Continuously learning and improving.
 
-## ⚡ My Tech Stack
+---
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+## ⚡ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,firebase,supabase,git,github,vercel&perline=11" alt="Tech Stack"/>
+
+</div>
+
+| HTML | CSS | JavaScript | TypeScript | React | Next.js | Firebase | Supabase | Git | GitHub | Vercel |
+|:----:|:---:|:----------:|:----------:|:-----:|:-------:|:--------:|:--------:|:---:|:------:|:------:|
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Repository |
-|---|---|---|
-| 🌐 MyCampus | Web Development Project | [View Project](https://github.com/SayanKumarPatra/mycampus) |
-| 🤖 SanaAI | AI-focused Project | [View Project](https://github.com/SayanKumarPatra/SanaAI) |
-| 💳 Billkart | Digital Product Project | [View Project](https://github.com/SayanKumarPatra/Billkart) |
-| ⚙️ Ssahaworks | Software Development Project | [View Project](https://github.com/SayanKumarPatra/Ssahaworks) |
-| 📚 ShobdoKotha | Web-based Project | [View Project](https://github.com/SayanKumarPatra/ShobdoKotha) |
-| 🎁 GiftKartPlus | E-commerce Project | [View Project](https://github.com/SayanKumarPatra/GiftKartPlus) |
+| Project | Description |
+|---------|-------------|
+| 🏫 **[MyCampus](https://github.com/SayanKumarPatra?tab=repositories)** | A campus management web application. |
+| 🤖 **[SanaAI](https://github.com/SayanKumarPatra?tab=repositories)** | An AI-focused web application. |
+| 🧾 **[Billkart](https://github.com/SayanKumarPatra?tab=repositories)** | A digital billing and product platform. |
+| ⚙️ **[Ssahaworks](https://github.com/SayanKumarPatra?tab=repositories)** | A software development project. |
+| 📖 **[ShobdoKotha](https://github.com/SayanKumarPatra?tab=repositories)** | A web-based digital platform. |
+| 🎁 **[GiftKartPlus](https://github.com/SayanKumarPatra?tab=repositories)** | An e-commerce gift store with modern UI. |
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SayanKumarPatra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SayanKumarPatra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SayanKumarPatra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0b1f" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayanKumarPatra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0b1f" alt="Most Used Languages"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SayanKumarPatra&theme=tokyo-night&hide_border=true&bg_color=0d0b1f" alt="Contribution Activity" width="100%"/>
+
+</div>
+
+**Quick facts**
+
+- 🔹 Total Commits: **271+**
+- 🔹 Total Repositories: **8**
+- ⭐ Total Stars: **0**
+- 🍴 Total Forks: **0**
+- 📅 Joined GitHub: **Mar 2024**
+- 🟩 **271 contributions** in the last year
 
 ---
 
-## 🔥 Contribution Streak
+## 🏆 Achievements & Highlights
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SayanKumarPatra&theme=tokyonight&hide_border=true&background=0D1117)
+🔥 &nbsp; 📊 &nbsp; ⭐ &nbsp; 🚀
 
----
-
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SayanKumarPatra&theme=tokyo-night&hide_border=true)
+- 🌍 Open Source Contributor
+- 🧩 Problem Solver
+- 📚 Continuous Learner
+- 🤝 Open to Collaboration
 
 ---
 
 ## 🤝 Let's Connect
 
-🌐 **Portfolio:** https://sayankumarpatra.web.app/
+<div align="center">
 
-💼 **LinkedIn:** https://www.linkedin.com/in/sayan-kumar-patra-509b87347
+[![Portfolio](https://img.shields.io/badge/Portfolio-sayankumarpatra.web.app-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sayankumarpatra.web.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sayan-kumar-patra-509b87347)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SayanKumarPatra)
 
-🐙 **GitHub:** https://github.com/SayanKumarPatra
+</div>
 
 ---
 
-### 💡 Building Today. Innovating Tomorrow.
+<div align="center">
+
+### &lt;/&gt; *Building Today, Innovating Tomorrow.* &lt;/&gt;
 
 Thanks for visiting my GitHub profile! ⭐
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:09090F&height=100&section=footer)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
